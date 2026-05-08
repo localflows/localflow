@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+src-tauri/target/
+src-tauri/binaries/
+
+# Local app data and state
+.localflow/
+*.db
+*.db-journal
+*.db-wal
+
+# IDE and editor config
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude Code / AI tooling (local config)
+.claude/
+
+# Environment and secrets
+.env
+.env.*
+*.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+
+# Tauri dev artifacts
+src-tauri/gen/
+
+# Logs
+*.log

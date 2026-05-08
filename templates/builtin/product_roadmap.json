@@ -1,0 +1,14 @@
+{
+  "id": "template-product-roadmap",
+  "name": "Product Roadmap",
+  "description": "Quarterly planning board for initiatives and delivery stages.",
+  "type": "builtin",
+  "config": {
+    "columns": ["Ideas", "Planned", "In Delivery", "Validation", "Released"],
+    "labels": [
+      { "name": "research", "color": "#4f6d5d" },
+      { "name": "platform", "color": "#785c37" },
+      { "name": "ux", "color": "#8b4a41" }
+    ]
+  }
+}

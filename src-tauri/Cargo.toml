@@ -1,0 +1,37 @@
+[package]
+name = "localflow"
+version = "0.1.0"
+description = "Local-first project management application"
+edition = "2021"
+default-run = "localflow"
+
+[lib]
+name = "localflow_lib"
+crate-type = ["lib", "cdylib", "staticlib"]
+
+[[bin]]
+name = "localflow-mcp"
+path = "src/bin/localflow-mcp.rs"
+
+[build-dependencies]
+tauri-build = { version = "=2.0.0", features = [] }
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "=2.0.0", features = [] }
+tauri-plugin-shell = "=2.0.0"
+tauri-plugin-dialog = "=2.0.0"
+tauri-plugin-fs = "=2.0.0"
+tokio = { version = "1", features = ["full"] }
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+thiserror = "1"
+anyhow = "1"
+dirs = "5"
+rusqlite = "0.31"
+toml_edit = "0.25.4"
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]

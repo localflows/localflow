@@ -1,0 +1,14 @@
+{
+  "id": "template-bug-tracker",
+  "name": "Bug Tracker",
+  "description": "Intake and triage board for defects and regressions.",
+  "type": "builtin",
+  "config": {
+    "columns": ["Inbox", "Triaged", "Fixing", "Verifying", "Closed"],
+    "labels": [
+      { "name": "severity-high", "color": "#8b4a41" },
+      { "name": "severity-medium", "color": "#785c37" },
+      { "name": "needs-repro", "color": "#4f6d5d" }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "template-content-pipeline",
+  "name": "Content Pipeline",
+  "description": "Editorial flow for drafts, review, and publishing.",
+  "type": "builtin",
+  "config": {
+    "columns": ["Ideas", "Drafting", "Editing", "Scheduled", "Published"],
+    "labels": [
+      { "name": "article", "color": "#785c37" },
+      { "name": "release-notes", "color": "#4f6d5d" },
+      { "name": "social", "color": "#8b4a41" }
+    ]
+  }
+}

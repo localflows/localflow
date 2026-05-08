@@ -1,0 +1,23 @@
+{
+  "id": "template-software-project",
+  "name": "Software Project",
+  "description": "Starter board for shipping a desktop or web product.",
+  "type": "builtin",
+  "config": {
+    "columns": ["Backlog", "Todo", "In Progress", "Review", "Done"],
+    "labels": [
+      { "name": "backend", "color": "#785c37" },
+      { "name": "frontend", "color": "#4f6d5d" },
+      { "name": "docs", "color": "#8b4a41" }
+    ],
+    "taskTypes": ["feature", "bug", "documentation"],
+    "documentSections": ["Requirements", "Implementation Notes", "Release Checklist"],
+    "starterTasks": [
+      {
+        "title": "Define storage boundary",
+        "description": "Separate workspace bundle data from machine-local profile data.",
+        "priority": "high"
+      }
+    ]
+  }
+}

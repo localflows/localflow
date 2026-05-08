@@ -1,0 +1,14 @@
+{
+  "id": "template-research-project",
+  "name": "Research Project",
+  "description": "Capture questions, references, experiments, and findings locally.",
+  "type": "builtin",
+  "config": {
+    "columns": ["Questions", "Reading", "Experimenting", "Synthesizing", "Complete"],
+    "labels": [
+      { "name": "source", "color": "#785c37" },
+      { "name": "finding", "color": "#4f6d5d" },
+      { "name": "follow-up", "color": "#8b4a41" }
+    ]
+  }
+}
